@@ -1,7 +1,7 @@
 # Factory temperature monitor
 
-[![tests](https://github.com/afnanamirruddin/python-factory-temperature-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanamirruddin/python-factory-temperature-monitor/actions/workflows/tests.yml)
-[![Open factory_temperature_monitor.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afnanamirruddin/python-factory-temperature-monitor/blob/main/factory_temperature_monitor.ipynb)
+[![tests](https://github.com/byafnan/python-factory-temperature-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/python-factory-temperature-monitor/actions/workflows/tests.yml)
+[![Open factory_temperature_monitor.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byafnan/python-factory-temperature-monitor/blob/main/factory_temperature_monitor.ipynb)
 
 A small monitoring loop for a factory floor. The operator enters a production line, then the temperature of its three machines. Low readings are skipped with `continue`, a critical reading stops that line with `break`, and the whole program runs until the operator enters -1.
 
